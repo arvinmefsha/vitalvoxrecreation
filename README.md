@@ -1,0 +1,1 @@
+this is my attempt at recreating my team's hophacks project vitalvox solo without ai help
